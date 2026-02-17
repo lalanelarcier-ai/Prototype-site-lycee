@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Lycée Bilingue de Yaoundé 1 - Excellence académique et formation bilingue de qualité">
+    <title>Lycée Bilingue de Yaoundé 1 - Accueil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.png" alt="Logo Lycée Bilingue de Yaoundé 1" class="logo-img">
+                <span class="logo-text">LBY1</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li class="nav-item"><a href="#etablissement" class="nav-link">Établissement</a></li>
+                <li class="nav-item"><a href="#admission" class="nav-link">Admission</a></li>
+                <li class="nav-item"><a href="#scolarite" class="nav-link">Scolarité</a></li>
+                <li class="nav-item"><a href="#periscolaire" class="nav-link">Péri-scolaire</a></li>
+                <li class="nav-item"><a href="#orientation" class="nav-link">Orientation</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="hero-subtitle">Bienvenue au</span>
+                Lycée Bilingue de Yaoundé 1
+            </h1>
+            <p class="hero-description">Excellence académique, formation bilingue et développement intégral de nos
+                élèves</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Découvrir</a>
+                <a href="#admission" class="btn btn-secondary">Admission</a>
+            </div>
+        </div>
+        <div class="explore-btn" id="exploreBtn">
+            <span>EXPLORE</span>
+            <svg class="explore-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 5v14M19 12l-7 7-7-7" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- Mot du Proviseur -->
+    <section class="principal-message" id="about" data-animate>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Message</span>
+                <h2 class="section-title">Mot du Proviseur</h2>
+            </div>
+            <div class="principal-content">
+                <div class="principal-image">
+                    <img src="principal.jpg" alt="Proviseur du Lycée">
+                    <div class="principal-quote-icon">"</div>
+                </div>
+                <div class="principal-text">
+                    <blockquote class="principal-quote">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                        laboris nisi ut aliquip ex ea commodo consequat.
+                    </blockquote>
+                    <p class="principal-body">
+                        Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                        pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt
+                        mollit anim id est laborum. Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                        accusantium doloremque laudantium.
+                    </p>
+                    <div class="principal-signature">
+                        <strong>Dr. Jean-Baptiste KAMGA</strong>
+                        <span>Proviseur</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À la Une -->
+    <section class="news-section" id="news" data-animate>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">À la Une</h2>
+            </div>
+
+            <!-- Tabs Navigation -->
+            <div class="news-tabs">
+                <button class="news-tab active" data-tab="actualite">Actualité</button>
+                <button class="news-tab" data-tab="evenements">Événements</button>
+                <button class="news-tab" data-tab="calendrier">Calendrier</button>
+            </div>
+
+            <!-- Tab Content: Actualité -->
+            <div class="news-tab-content active" id="actualite">
+                <div class="news-grid-tabs">
+                    <article class="news-card-tab">
+                        <div class="news-image-tab">
+                            <img src="news1.jpg" alt="Actualité 1">
+                        </div>
+                        <div class="news-content-tab">
+                            <h3 class="news-title-tab">L'Australie s'invite à Fustel : retour sur la matinée « Aussie »
+                                des CM2</h3>
+                            <span class="news-date-tab">📅 29 janvier 2026</span>
+                        </div>
+                    </article>
+                    <article class="news-card-tab">
+                        <div class="news-image-tab">
+                            <img src="news2.jpg" alt="Actualité 2">
+                        </div>
+                        <div class="news-content-tab">
+                            <h3 class="news-title-tab">Journée Portes Ouvertes : Découvrez notre établissement</h3>
+                            <span class="news-date-tab">📅 28 janvier 2026</span>
+                        </div>
+                    </article>
+                    <article class="news-card-tab">
+                        <div class="news-image-tab">
+                            <img src="news3.jpg" alt="Actualité 3">
+                        </div>
+                        <div class="news-content-tab">
+                            <h3 class="news-title-tab">Nouveau Laboratoire de Sciences : Innovation et Excellence</h3>
+                            <span class="news-date-tab">📅 15 janvier 2026</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Tab Content: Événements -->
+            <div class="news-tab-content" id="evenements">
+                <div class="news-grid-tabs">
+                    <article class="news-card-tab">
+                        <div class="news-image-tab">
+                            <img src="news1.jpg" alt="Événement 1">
+                        </div>
+                        <div class="news-content-tab">
+                            <h3 class="news-title-tab">Cérémonie de remise des diplômes – Session du Baccalauréat 2025
+                            </h3>
+                            <span class="news-date-tab">📅 9 juillet 2025</span>
+                        </div>
+                    </article>
+                    <article class="news-card-tab">
+                        <div class="news-image-tab">
+                            <img src="gallery5.jpg" alt="Événement 2">
+                        </div>
+                        <div class="news-content-tab">
+                            <h3 class="news-title-tab">Célébration de fin d'année : un au revoir plein d'émotion</h3>
+                            <span class="news-date-tab">📅 1 juillet 2025</span>
+                        </div>
+                    </article>
+                    <article class="news-card-tab">
+                        <div class="news-image-tab">
+                            <img src="gallery2.jpg" alt="Événement 3">
+                        </div>
+                        <div class="news-content-tab">
+                            <h3 class="news-title-tab">Tournoi Inter-Classes : Sport et Fair-Play</h3>
+                            <span class="news-date-tab">📅 15 juin 2025</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Tab Content: Calendrier -->
+            <div class="news-tab-content" id="calendrier">
+                <div class="calendar-content">
+                    <div class="calendar-month">
+                        <h3>Février 2026</h3>
+                        <ul class="calendar-events">
+                            <li><strong>10 Février</strong> - Réunion parents-professeurs</li>
+                            <li><strong>14 Février</strong> - Journée culturelle</li>
+                            <li><strong>20 Février</strong> - Début des vacances scolaires</li>
+                        </ul>
+                    </div>
+                    <div class="calendar-month">
+                        <h3>Mars 2026</h3>
+                        <ul class="calendar-events">
+                            <li><strong>10 Mars</strong> - Reprise des cours</li>
+                            <li><strong>15 Mars</strong> - Examens trimestriels</li>
+                            <li><strong>25 Mars</strong> - Conseil de classe</li>
+                        </ul>
+                    </div>
+                    <div class="calendar-month">
+                        <h3>Avril 2026</h3>
+                        <ul class="calendar-events">
+                            <li><strong>5 Avril</strong> - Journée portes ouvertes</li>
+                            <li><strong>12 Avril</strong> - Sortie pédagogique</li>
+                            <li><strong>20 Avril</strong> - Vacances de printemps</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nos Chiffres Clés -->
+    <section class="stats-section" data-animate>
+        <div class="stats-overlay"></div>
+        <div class="container">
+            <div class="stats-header">
+                <h2 class="stats-title">Nos Chiffres Clés</h2>
+                <p class="stats-subtitle">Quelques statistiques à propos de notre école</p>
+            </div>
+            <div class="stats-container">
+                <div class="stat-item">
+                    <div class="stat-icon-box">
+                        <svg class="stat-svg-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="8" y="12" width="48" height="44" rx="4" stroke="currentColor" stroke-width="3" />
+                            <path d="M20 28h24M20 36h24M20 44h16" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" />
+                            <circle cx="32" cy="20" r="3" fill="currentColor" />
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">
+                            <span class="stat-number" data-target="99">0</span>
+                            <span class="stat-percent">%</span>
+                        </div>
+                        <div class="stat-text">De réussite aux examens</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon-box">
+                        <svg class="stat-svg-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="12" y="16" width="40" height="36" rx="3" stroke="currentColor" stroke-width="3" />
+                            <path d="M20 28h24M20 36h20M20 44h16" stroke="currentColor" stroke-width="2.5"
+                                stroke-linecap="round" />
+                            <rect x="24" y="8" width="16" height="8" rx="2" stroke="currentColor" stroke-width="3" />
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">
+                            <span class="stat-number" data-target="70">0</span>
+                            <span class="stat-percent">%</span>
+                        </div>
+                        <div class="stat-text">D'enseignants certifiés Éducation Nationale Française</div>
+                    </div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon-box">
+                        <svg class="stat-svg-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="20" r="8" stroke="currentColor" stroke-width="3" />
+                            <path d="M32 28c-8 0-14 4-14 10v8h28v-8c0-6-6-10-14-10z" stroke="currentColor"
+                                stroke-width="3" />
+                            <path d="M24 32l4 4 8-8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <div class="stat-info">
+                        <div class="stat-value">
+                            <span class="stat-number" data-target="35">0</span>
+                        </div>
+                        <div class="stat-text">Nationalités dans l'Établissement</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galerie -->
+    <section class="gallery-section" id="gallery" data-animate>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Vie Scolaire</span>
+                <h2 class="section-title">Galerie</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="campus">
+                    <img src="gallery1.jpg" alt="Campus du lycée">
+                    <div class="gallery-overlay">
+                        <h4>Campus Principal</h4>
+                        <p>Vue d'ensemble de nos installations</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activites">
+                    <img src="gallery2.jpg" alt="Activités sportives">
+                    <div class="gallery-overlay">
+                        <h4>Activités Sportives</h4>
+                        <p>Développement physique et esprit d'équipe</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="laboratoire">
+                    <img src="gallery3.jpg" alt="Laboratoire">
+                    <div class="gallery-overlay">
+                        <h4>Laboratoire de Sciences</h4>
+                        <p>Équipements modernes pour l'apprentissage</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="bibliotheque">
+                    <img src="gallery4.jpg" alt="Bibliothèque">
+                    <div class="gallery-overlay">
+                        <h4>Bibliothèque</h4>
+                        <p>Espace de lecture et de recherche</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="activites">
+                    <img src="gallery5.jpg" alt="Activités culturelles">
+                    <div class="gallery-overlay">
+                        <h4>Activités Culturelles</h4>
+                        <p>Expression artistique et créativité</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="campus">
+                    <img src="gallery6.jpg" alt="Salles de classe">
+                    <div class="gallery-overlay">
+                        <h4>Salles de Classe</h4>
+                        <p>Environnement propice à l'apprentissage</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partenaires -->
+    <section class="partners-section" data-animate>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Collaboration</span>
+                <h2 class="section-title">Nos Partenaires</h2>
+            </div>
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <img src="partner1.png" alt="Partenaire 1">
+                </div>
+                <div class="partner-card">
+                    <img src="partner2.png" alt="Partenaire 2">
+                </div>
+                <div class="partner-card">
+                    <img src="partner3.png" alt="Partenaire 3">
+                </div>
+                <div class="partner-card">
+                    <img src="partner4.png" alt="Partenaire 4">
+                </div>
+                <div class="partner-card">
+                    <img src="partner5.png" alt="Partenaire 5">
+                </div>
+                <div class="partner-card">
+                    <img src="partner6.png" alt="Partenaire 6">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="testimonials-section" id="testimonials" data-animate>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Témoignages</span>
+                <h2 class="section-title">Ce qu'ils disent de nous</h2>
+            </div>
+            <div class="testimonials-carousel">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">
+                            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt
+                            ut labore et dolore magna aliqua. Une expérience exceptionnelle pour notre fille."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="parent1.jpg" alt="Parent">
+                            <div>
+                                <strong>Marie NKOMO</strong>
+                                <span>Parent d'élève</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">
+                            "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Les enseignants sont
+                            dévoués et l'environnement est propice à l'apprentissage."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="parent2.jpg" alt="Parent">
+                            <div>
+                                <strong>Paul MBARGA</strong>
+                                <span>Parent d'élève</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">
+                            "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore. Mon fils a
+                            développé une passion pour les sciences grâce à cet établissement."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="parent3.jpg" alt="Parent">
+                            <div>
+                                <strong>Sylvie FOTSO</strong>
+                                <span>Parent d'élève</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prevBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6" />
+                        </svg>
+                    </button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn" id="nextBtn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact" data-animate>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contactez-nous</span>
+                <h2 class="section-title">Prenez Contact</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Informations de Contact</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Adresse</strong>
+                            <p>BP 1234, Yaoundé, Cameroun</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <p>+237 222 123 456</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <strong>Email</strong>
+                            <p>contact@lby1.edu.cm</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Nom complet</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" required>
+                        <label for="phone">Téléphone</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" required></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="logo.png" alt="Logo LBY1">
+                        <span>LBY1</span>
+                    </div>
+                    <p class="footer-description">
+                        Excellence académique et formation bilingue de qualité depuis 1985.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
+                                </path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Liens Rapides</h4>
+                    <ul class="footer-links">
+                        <li><a href="#etablissement">Établissement</a></li>
+                        <li><a href="#admission">Admission</a></li>
+                        <li><a href="#scolarite">Scolarité</a></li>
+                        <li><a href="#periscolaire">Péri-scolaire</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Calendrier Scolaire</a></li>
+                        <li><a href="#">Règlement Intérieur</a></li>
+                        <li><a href="#">Espace Parents</a></li>
+                        <li><a href="#">Espace Élèves</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Horaires</h4>
+                    <p class="footer-hours">
+                        <strong>Lundi - Vendredi</strong><br>
+                        7h30 - 17h00<br><br>
+                        <strong>Samedi</strong><br>
+                        8h00 - 13h00
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lycée Bilingue de Yaoundé 1. Tous droits réservés.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Politique de confidentialité</a>
+                    <a href="#">Mentions légales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">&times;</button>
+        <img src="" alt="" id="lightboxImg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
